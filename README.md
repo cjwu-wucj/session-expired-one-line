@@ -4,7 +4,9 @@
 [![rank](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/cjwu-wucj/session-expired-one-line/rank.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
 [![reward](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/cjwu-wucj/session-expired-one-line/reward.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
 
-A tiny program that writes one funny, painful expired-session line to `/output/entry.txt`.
+A tiny program that writes one funny, painful expired-session line to `/output/entry.txt`:
+
+> Your session has expired. Please log in again to continue from exactly where you didn't save.
 
 ## Run it
 

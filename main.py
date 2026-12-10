@@ -1,8 +1,8 @@
 from pathlib import Path
 
 LINE = (
-    "Your session has expired; please log in again. "
-    "Your unsaved work is now perfectly private — even from you."
+    "Your session has expired. Please log in again "
+    "to continue from exactly where you didn't save."
 )
 
 
